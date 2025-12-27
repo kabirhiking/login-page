@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root{
+  --main-color:#6400e4;
+  --box-shadow:0px 3px 5px 0px rgba(0,0,0,0.34);
+  --hover-shadow:0px 4px 4px 0px rgba(3, 3, 3, 0.561);
+  --nav-shadow:0px 0px 10px 0px rgba(0,0,0,0.100);
+  --light-black:#141c3a;
+}
+
+body{
+    font-family: "Nunito", sans-serif;
+
+}
+
+.container{
+    width: 90%;
+    max-width: 460px;
+    margin: 100px auto;
+    padding: 0 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin: 30px 0;
+}
+
+form label{
+  margin: 5px 0;
+  display: block;
+  font-size: 16px;
+}
+
+form input[type="text"], input[type="password"]{
+    width: 100%;
+    margin: 5px 0;
+    margin-bottom: 20px;
+    height: 55px;
+    border: 0.5px solid #b8b8b85d;
+    border-radius: 3px;
+    padding: 0 15px;
+    font-size: 16px;
+    font-family: "Nunito", sans-serif;
+    display: block;
+}
+
+form a{
+  display: block;
+  margin: 10px 0;
+  margin-top: 5px;
+  text-decoration: none;
+  color: var(--main-color);
+  font-weight:bold;
+  font-size: 14px;
+}
+
+form input[type="submit"]{
+  height:50px;
+  width: auto;
+  padding: 0 35px;
+  margin: 20px 0;
+  background: var(--main-color);
+  font-size:16px;
+  font-family:"Nunito",sans-serif;
+  border: none;
+  border-radius: 5px;
+  color:white;
+  box-shadow: var(--box-shadow);
+  cursor: pointer;
+  transition: 0.1s ease;
+}
+
+form input[type="submit"]:hover{
+  box-shadow:var(--hover-shadow);
+  transform: translateY(-3px);
+}
+
+
+.footer h3{
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.footer .images{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.footer .images img{
+    width: 55px;
+    height: 55px;
+    border: 1px solid #a8a2a2;
+    padding: 12px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+    object-fit: contain;
+}
+
+.footer .images img:hover{
+    box-shadow: var(--box-shadow);
+cursor: pointer;
+}
+
+.footer a{
+    display: block;
+    text-align: right;
+    color: #333;
+    margin: 10px 0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer a strong{
+    color: var(--main-color);
+    text-decoration: underline;
+}
+
+    
